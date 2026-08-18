@@ -1,0 +1,10 @@
+# Licensed market data — never committed. See data/README.md.
+data/bars/
+
+# The export pipeline that copies cleared scripts out of the private repo.
+.tools/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

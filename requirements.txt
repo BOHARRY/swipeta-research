@@ -1,0 +1,5 @@
+# Pinned loosely on purpose: three stable libraries, and the studies use only
+# long-settled APIs. `research/coin_vs_skill.py` needs none of them.
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14.0

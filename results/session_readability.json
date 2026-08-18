@@ -1,0 +1,182 @@
+{
+  "method": {
+    "bars": "cached 1-minute bars bucketed to 5 minutes on the wall clock, regular session only",
+    "horizon": "15 minutes (3 bars), close to close",
+    "atr": "mean true range over the previous 5 COMPLETE sessions, normalised by price — known before the bell, so the opening bars are in scope and are not normalised by their own volatility. ⚠️ Not the same estimator as horizon_sweep's same-session rolling ATR; band shares are not comparable across the two.",
+    "readable_band": "1.0-3.0x that ATR, the band the question bank selects for",
+    "matched": "one bucket against the REST of the session, cells are sym × year × atrq; time of day is the treatment and so cannot be a cell key",
+    "not_measured": "no stop, no target, no costs; direction and size only"
+  },
+  "universe": {
+    "symbols": 22,
+    "range": [
+      "2022-03-07",
+      "2026-06-30"
+    ],
+    "decision_points": 1679763
+  },
+  "whole_session": {
+    "up_share_pct": 51.67,
+    "median_move_in_atr": 0.69,
+    "readable_share_pct": 31.07,
+    "follow_hit_pct": 50.25
+  },
+  "by_half_hour": {
+    "09:30-10:00": {
+      "decision_points": 137200,
+      "up_share_pct": 51.11,
+      "median_move_in_atr": 1.379,
+      "readable_share_pct": 45.67,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.65,
+        "matched_expected_pct": 50.21,
+        "difference_points": 0.43,
+        "p_value": 0.0014
+      }
+    },
+    "10:00-10:30": {
+      "decision_points": 137287,
+      "up_share_pct": 51.67,
+      "median_move_in_atr": 1.034,
+      "readable_share_pct": 43.46,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.42,
+        "matched_expected_pct": 50.24,
+        "difference_points": 0.19,
+        "p_value": 0.1673
+      }
+    },
+    "10:30-11:00": {
+      "decision_points": 136206,
+      "up_share_pct": 50.88,
+      "median_move_in_atr": 0.878,
+      "readable_share_pct": 39.99,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.01,
+        "matched_expected_pct": 50.28,
+        "difference_points": -0.27,
+        "p_value": 0.0455
+      }
+    },
+    "11:00-11:30": {
+      "decision_points": 135718,
+      "up_share_pct": 51.5,
+      "median_move_in_atr": 0.757,
+      "readable_share_pct": 35.08,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.62,
+        "matched_expected_pct": 50.22,
+        "difference_points": 0.4,
+        "p_value": 0.003
+      }
+    },
+    "11:30-12:00": {
+      "decision_points": 134554,
+      "up_share_pct": 51.19,
+      "median_move_in_atr": 0.672,
+      "readable_share_pct": 31.02,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 49.71,
+        "matched_expected_pct": 50.3,
+        "difference_points": -0.59,
+        "p_value": 0.0
+      }
+    },
+    "12:00-12:30": {
+      "decision_points": 133809,
+      "up_share_pct": 51.81,
+      "median_move_in_atr": 0.609,
+      "readable_share_pct": 27.28,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.44,
+        "matched_expected_pct": 50.24,
+        "difference_points": 0.2,
+        "p_value": 0.1471
+      }
+    },
+    "12:30-13:00": {
+      "decision_points": 132782,
+      "up_share_pct": 51.92,
+      "median_move_in_atr": 0.587,
+      "readable_share_pct": 25.65,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.07,
+        "matched_expected_pct": 50.27,
+        "difference_points": -0.2,
+        "p_value": 0.1392
+      }
+    },
+    "13:00-13:30": {
+      "decision_points": 132201,
+      "up_share_pct": 52.33,
+      "median_move_in_atr": 0.578,
+      "readable_share_pct": 25.28,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.34,
+        "matched_expected_pct": 50.25,
+        "difference_points": 0.09,
+        "p_value": 0.5281
+      }
+    },
+    "13:30-14:00": {
+      "decision_points": 132245,
+      "up_share_pct": 51.68,
+      "median_move_in_atr": 0.566,
+      "readable_share_pct": 24.39,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.22,
+        "matched_expected_pct": 50.26,
+        "difference_points": -0.04,
+        "p_value": 0.7964
+      }
+    },
+    "14:00-14:30": {
+      "decision_points": 132607,
+      "up_share_pct": 52.88,
+      "median_move_in_atr": 0.558,
+      "readable_share_pct": 23.78,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.28,
+        "matched_expected_pct": 50.25,
+        "difference_points": 0.02,
+        "p_value": 0.862
+      }
+    },
+    "14:30-15:00": {
+      "decision_points": 132838,
+      "up_share_pct": 51.64,
+      "median_move_in_atr": 0.552,
+      "readable_share_pct": 23.45,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.37,
+        "matched_expected_pct": 50.25,
+        "difference_points": 0.13,
+        "p_value": 0.3607
+      }
+    },
+    "15:00-15:30": {
+      "decision_points": 134294,
+      "up_share_pct": 51.18,
+      "median_move_in_atr": 0.575,
+      "readable_share_pct": 25.04,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 49.97,
+        "matched_expected_pct": 50.28,
+        "difference_points": -0.31,
+        "p_value": 0.0235
+      }
+    },
+    "15:30-16:00": {
+      "decision_points": 68022,
+      "up_share_pct": 52.21,
+      "median_move_in_atr": 0.744,
+      "readable_share_pct": 34.16,
+      "follow_vs_rest_of_session": {
+        "observed_pct": 50.15,
+        "matched_expected_pct": 50.25,
+        "difference_points": -0.11,
+        "p_value": 0.5749
+      }
+    }
+  }
+}

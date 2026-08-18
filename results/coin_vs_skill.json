@@ -1,0 +1,57 @@
+{
+  "method": {
+    "scores": "exact binomial, p = 0.5",
+    "streaks": "exact dynamic program over run length, p = 0.5",
+    "sample_size": "one-sample proportion test against p0 = 0.5, 80% power, 5% two-sided",
+    "slice_comparison": "TWO-sample proportion test between two situation slices, 80% power, 5% two-sided, reported per side"
+  },
+  "a_coin_flipping_player": {
+    "20_answers": {
+      "scores_at_least_60pct": 25.17,
+      "scores_at_least_65pct": 13.16,
+      "scores_at_least_70pct": 5.77,
+      "longest_streak": {
+        "at_least_5": 24.99,
+        "at_least_7": 5.82,
+        "at_least_10": 0.59
+      }
+    },
+    "50_answers": {
+      "scores_at_least_60pct": 10.13,
+      "scores_at_least_65pct": 3.25,
+      "scores_at_least_70pct": 0.33,
+      "longest_streak": {
+        "at_least_5": 55.19,
+        "at_least_7": 16.53,
+        "at_least_10": 2.04
+      }
+    },
+    "100_answers": {
+      "scores_at_least_60pct": 2.84,
+      "scores_at_least_65pct": 0.18,
+      "scores_at_least_70pct": 0.0,
+      "longest_streak": {
+        "at_least_5": 81.01,
+        "at_least_7": 31.75,
+        "at_least_10": 4.41
+      }
+    }
+  },
+  "answers_to_detect_real_skill": {
+    "70pct_player": 47,
+    "65pct_player": 85,
+    "60pct_player": 194,
+    "55pct_player": 783,
+    "52pct_player": 4904
+  },
+  "answers_per_side_to_separate_two_slices": {
+    "20pt_gap": 97,
+    "10pt_gap": 392,
+    "5pt_gap": 1569
+  },
+  "headline": {
+    "n": 20,
+    "coin_scores_13_or_more_pct": 13.16,
+    "coin_gets_a_run_of_5_pct": 24.99
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "method": {
+    "bars": "cached 1-minute bars bucketed to 5 minutes on the wall clock, regular session only",
+    "horizon": "15 minutes (3 bars), close to close — production's settlement horizon",
+    "resolved": "bullish signal resolves when price is higher 15 minutes later; bearish when lower",
+    "unconditional_baseline": "the plain rate over every decision point in scope",
+    "matched_baseline": "non-pattern bars in the same sym × year × hour × atrq cell; ATR terciles are cut within each symbol; expected counts summed over occurrences (a stratified comparison, not a test against one number)",
+    "spacing_rule": "the spaced figures keep only signals at least 3 bars apart within a symbol-DAY (bar indices restart each session), so no two outcome windows overlap",
+    "not_measured": "no stop, no target, no position management; a directional test only"
+  },
+  "universe": {
+    "symbols": 22,
+    "range": [
+      "2022-03-07",
+      "2026-06-30"
+    ],
+    "cells": 1931
+  },
+  "baseline_all_bars": {
+    "decision_points": 1372584,
+    "up_share_pct": 51.73,
+    "down_share_pct": 48.27,
+    "median_move_in_atr": 0.743
+  },
+  "definitions": {
+    "body": {
+      "occurrences": 159880,
+      "share_of_all_bars_pct": 11.65,
+      "bullish": 80077,
+      "bearish": 79803,
+      "median_move_in_atr": 0.735,
+      "vs_unconditional": {
+        "resolved_pct": 49.54,
+        "bullish_up": {
+          "share_pct": 51.42,
+          "z": -1.8,
+          "p_value": 0.0724
+        },
+        "bearish_down": {
+          "share_pct": 47.65,
+          "z": -3.48,
+          "p_value": 0.0005
+        }
+      },
+      "vs_matched": {
+        "matchable": 159878,
+        "unmatchable": 2,
+        "bullish_up": {
+          "occurrences": 80075,
+          "observed_pct": 51.42,
+          "matched_expected_pct": 51.78,
+          "difference_points": -0.36,
+          "z": -2.04,
+          "p_value": 0.0414
+        },
+        "bearish_down": {
+          "occurrences": 79803,
+          "observed_pct": 47.65,
+          "matched_expected_pct": 48.33,
+          "difference_points": -0.68,
+          "z": -3.84,
+          "p_value": 0.0001
+        }
+      },
+      "spaced": {
+        "occurrences": 134844,
+        "resolved_pct": 49.48
+      }
+    },
+    "strict": {
+      "occurrences": 111364,
+      "share_of_all_bars_pct": 8.11,
+      "bullish": 55971,
+      "bearish": 55393,
+      "median_move_in_atr": 0.72,
+      "vs_unconditional": {
+        "resolved_pct": 49.85,
+        "bullish_up": {
+          "share_pct": 51.62,
+          "z": -0.56,
+          "p_value": 0.5763
+        },
+        "bearish_down": {
+          "share_pct": 48.07,
+          "z": -0.9,
+          "p_value": 0.3676
+        }
+      },
+      "vs_matched": {
+        "matchable": 111364,
+        "unmatchable": 0,
+        "bullish_up": {
+          "occurrences": 55971,
+          "observed_pct": 51.62,
+          "matched_expected_pct": 51.61,
+          "difference_points": 0.0,
+          "z": 0.01,
+          "p_value": 0.9919
+        },
+        "bearish_down": {
+          "occurrences": 55393,
+          "observed_pct": 48.07,
+          "matched_expected_pct": 48.5,
+          "difference_points": -0.43,
+          "z": -2.01,
+          "p_value": 0.0447
+        }
+      },
+      "spaced": {
+        "occurrences": 98956,
+        "resolved_pct": 49.83
+      }
+    },
+    "range": {
+      "occurrences": 110054,
+      "share_of_all_bars_pct": 8.02,
+      "bullish": 53724,
+      "bearish": 56330,
+      "median_move_in_atr": 0.743,
+      "vs_unconditional": {
+        "resolved_pct": 49.63,
+        "bullish_up": {
+          "share_pct": 51.36,
+          "z": -1.76,
+          "p_value": 0.0788
+        },
+        "bearish_down": {
+          "share_pct": 47.99,
+          "z": -1.29,
+          "p_value": 0.1964
+        }
+      },
+      "vs_matched": {
+        "matchable": 110051,
+        "unmatchable": 3,
+        "bullish_up": {
+          "occurrences": 53721,
+          "observed_pct": 51.36,
+          "matched_expected_pct": 51.83,
+          "difference_points": -0.47,
+          "z": -2.19,
+          "p_value": 0.0288
+        },
+        "bearish_down": {
+          "occurrences": 56330,
+          "observed_pct": 47.99,
+          "matched_expected_pct": 48.21,
+          "difference_points": -0.21,
+          "z": -1.01,
+          "p_value": 0.311
+        }
+      },
+      "spaced": {
+        "occurrences": 98484,
+        "resolved_pct": 49.61
+      }
+    },
+    "context": {
+      "occurrences": 94370,
+      "share_of_all_bars_pct": 6.88,
+      "bullish": 46128,
+      "bearish": 48242,
+      "median_move_in_atr": 0.742,
+      "vs_unconditional": {
+        "resolved_pct": 49.02,
+        "bullish_up": {
+          "share_pct": 50.73,
+          "z": -4.33,
+          "p_value": 0.0
+        },
+        "bearish_down": {
+          "share_pct": 47.4,
+          "z": -3.82,
+          "p_value": 0.0001
+        }
+      },
+      "vs_matched": {
+        "matchable": 94369,
+        "unmatchable": 1,
+        "bullish_up": {
+          "occurrences": 46127,
+          "observed_pct": 50.73,
+          "matched_expected_pct": 51.71,
+          "difference_points": -0.98,
+          "z": -4.24,
+          "p_value": 0.0
+        },
+        "bearish_down": {
+          "occurrences": 48242,
+          "observed_pct": 47.4,
+          "matched_expected_pct": 48.22,
+          "difference_points": -0.83,
+          "z": -3.63,
+          "p_value": 0.0003
+        }
+      },
+      "spaced": {
+        "occurrences": 86656,
+        "resolved_pct": 49.04
+      }
+    }
+  },
+  "overlap_pct": {
+    "body": {
+      "body": 100.0,
+      "strict": 69.7,
+      "range": 39.6,
+      "context": 59.0
+    },
+    "strict": {
+      "body": 100.0,
+      "strict": 100.0,
+      "range": 42.5,
+      "context": 59.7
+    },
+    "range": {
+      "body": 57.5,
+      "strict": 43.0,
+      "range": 100.0,
+      "context": 35.7
+    },
+    "context": {
+      "body": 100.0,
+      "strict": 70.4,
+      "range": 41.6,
+      "context": 100.0
+    }
+  },
+  "overlap_pct_note": "row ∩ column as a percentage of the ROW's occurrences; read asymmetrically"
+}

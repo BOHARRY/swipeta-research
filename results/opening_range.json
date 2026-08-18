@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "range": [
+      "2022-03-07",
+      "2026-06-30"
+    ],
+    "trading_days": 1082,
+    "symbols": [
+      "AAPL",
+      "AMD",
+      "AMZN",
+      "COIN",
+      "DIA",
+      "GOOGL",
+      "IWM",
+      "JNJ",
+      "KO",
+      "MSFT",
+      "NVDA",
+      "PG",
+      "PLTR",
+      "QQQ",
+      "SMH",
+      "SPY",
+      "TSLA",
+      "WMT",
+      "XLE",
+      "XLF",
+      "XLU",
+      "XLV"
+    ],
+    "opening_range_bars": 6,
+    "atr_bars": 14,
+    "bootstrap": {
+      "reps": 2000,
+      "seed": 20260810,
+      "cluster": "trading day"
+    }
+  },
+  "A_state": {
+    "n": 235004,
+    "base_rate_up_pct": 51.37,
+    "base_rate_ci95": [
+      50.87,
+      51.87
+    ],
+    "by_state": {
+      "above": {
+        "n": 70538,
+        "up_pct": 51.58
+      },
+      "below": {
+        "n": 64027,
+        "up_pct": 50.83
+      },
+      "inside": {
+        "n": 100439,
+        "up_pct": 51.55
+      }
+    }
+  },
+  "B_event": {
+    "n": 20650,
+    "median_breakout_time_ET": "10:15",
+    "breakouts_per_day_median": 19.0,
+    "side_split": {
+      "up": 10670,
+      "down": 9980
+    },
+    "continues_15m_pct": 51.32,
+    "continues_15m_ci95": [
+      50.39,
+      52.27
+    ],
+    "continues_30m_pct": 52.66,
+    "continuation_minus_base_pp": -0.03,
+    "continuation_minus_base_ci95": [
+      -1.17,
+      1.08
+    ],
+    "back_inside_15m_pct": 46.53,
+    "back_inside_30m_pct": 57.55,
+    "by_side": {
+      "down": {
+        "n": 9980,
+        "continues_15m_pct": 50.06,
+        "ci95": [
+          48.51,
+          51.45
+        ]
+      },
+      "up": {
+        "n": 10670,
+        "continues_15m_pct": 52.5,
+        "ci95": [
+          51.2,
+          53.88
+        ]
+      }
+    }
+  },
+  "C_time_matched_volatility": {
+    "n": 20650,
+    "median_move_after_breakout_atr": 0.575,
+    "median_same_bar_baseline_atr": 0.562,
+    "breakout_above_its_own_baseline_pct": 49.54
+  },
+  "D_by_distance": {
+    "under 0.25x ATR": {
+      "n": 9033,
+      "share_pct": 43.74,
+      "back_inside_15m_pct": 61.41,
+      "back_inside_30m_pct": 70.53,
+      "continues_15m_pct": 50.28,
+      "continues_15m_ci95": [
+        49.07,
+        51.42
+      ]
+    },
+    "0.25 to 0.5x ATR": {
+      "n": 5965,
+      "share_pct": 28.89,
+      "back_inside_15m_pct": 45.25,
+      "back_inside_30m_pct": 57.75,
+      "continues_15m_pct": 51.53,
+      "continues_15m_ci95": [
+        50.07,
+        52.92
+      ]
+    },
+    "0.5 to 1x ATR": {
+      "n": 4537,
+      "share_pct": 21.97,
+      "back_inside_15m_pct": 27.15,
+      "back_inside_30m_pct": 40.09,
+      "continues_15m_pct": 53.23,
+      "continues_15m_ci95": [
+        51.52,
+        54.97
+      ]
+    },
+    "over 1x ATR": {
+      "n": 1115,
+      "share_pct": 5.4,
+      "back_inside_15m_pct": 11.66,
+      "back_inside_30m_pct": 22.42,
+      "continues_15m_pct": 50.85,
+      "continues_15m_ci95": [
+        47.31,
+        54.46
+      ]
+    }
+  }
+}
