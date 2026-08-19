@@ -27,9 +27,14 @@ docs/       methodology, scope and known limitations
 | `session_readability.py` | How does move size, and the share of moves that go up, vary across the session? | [The open is not easier to call. It is easier to see.](https://www.swipeta.net/learn/the-open-is-not-easier-to-call-it-is-easier-to-see) |
 | `horizon_sweep.py` | What changes when the forecast horizon moves from 5 minutes to 120? | [Why the next 15 minutes, and not the next 5 or the next 120](https://www.swipeta.net/learn/why-the-next-15-minutes-and-not-the-next-5-or-the-next-120) |
 | `coin_vs_skill.py` | How good does a player with no skill look, and how many calls before skill is distinguishable from luck? | [How many calls before your record means anything](https://www.swipeta.net/learn/how-many-calls-before-your-record-means-anything), [We celebrate a streak that a coin gets 81 percent of the time](https://www.swipeta.net/learn/we-celebrate-a-streak-that-a-coin-gets-81-percent-of-the-time) and four others |
+| `bank_balance.py` | Is the question bank actually the 50/50 split several articles assume, and is it balanced inside each slice as well as overall? | the assumption behind [How many calls before your record means anything](https://www.swipeta.net/learn/how-many-calls-before-your-record-means-anything) and seven others |
 
 `coin_vs_skill.py` is exact combinatorics and needs no market data — it runs anywhere in under a
 second, and is the quickest way to check that a published figure matches its derivation.
+
+`bank_balance.py` takes the question bank rather than bars, and its output is published in part:
+the time-bucket and year cuts are here, the per-symbol cut is not. The reason is in the script's
+header — it is the live universe and its inventory, and it carries no finding anyway.
 
 ## Running one
 
@@ -50,6 +55,10 @@ The universe is **22 US equities and ETFs**, 5-minute buckets aggregated from 1-
 other periods, other bar sizes or the overnight session — and several of the studies are about
 exactly that distinction. [`docs/methodology.md`](docs/methodology.md) states the limitations before
 the results.
+
+One exception: `bank_balance.py` measures the question bank rather than the tape, so its universe is
+the bank's, not the 22 symbols above. It is a check on a stated property of the product, not a
+market finding.
 
 None of these studies model a stop, a target, position sizing, slippage or commission. They measure
 direction over a fixed horizon. **A directional edge measured this way is not a trading strategy and

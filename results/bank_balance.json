@@ -1,0 +1,110 @@
+{
+  "method": {
+    "measures": "the outcome label shipped with each question, not its difficulty",
+    "test": "two-sided normal approximation to the binomial against p0 = 0.5",
+    "min_slice": 500,
+    "min_slice_note": "smaller cells are counted in the total but not reported as slices",
+    "published_cuts": "time bucket and year; the per-symbol cut is not published"
+  },
+  "bank": {
+    "source": "the shipped question bank",
+    "questions": 52768
+  },
+  "overall": {
+    "up": 26380,
+    "down": 26388,
+    "up_share_pct": 49.992,
+    "p_vs_50": 0.972218
+  },
+  "by_time_bucket": {
+    "afternoon": {
+      "n": 10994,
+      "up_share_pct": 50.946,
+      "p_vs_50": 0.047284
+    },
+    "midday": {
+      "n": 22931,
+      "up_share_pct": 50.822,
+      "p_vs_50": 0.012789
+    },
+    "morning": {
+      "n": 9786,
+      "up_share_pct": 48.416,
+      "p_vs_50": 0.001726
+    },
+    "open": {
+      "n": 2663,
+      "up_share_pct": 47.916,
+      "p_vs_50": 0.031477
+    },
+    "power-hour": {
+      "n": 6394,
+      "up_share_pct": 48.655,
+      "p_vs_50": 0.031476
+    }
+  },
+  "by_year": {
+    "2022": {
+      "n": 10134,
+      "up_share_pct": 50.484,
+      "p_vs_50": 0.330305
+    },
+    "2023": {
+      "n": 12183,
+      "up_share_pct": 50.086,
+      "p_vs_50": 0.849107
+    },
+    "2024": {
+      "n": 12192,
+      "up_share_pct": 49.172,
+      "p_vs_50": 0.067336
+    },
+    "2025": {
+      "n": 12220,
+      "up_share_pct": 50.278,
+      "p_vs_50": 0.538463
+    },
+    "2026": {
+      "n": 6039,
+      "up_share_pct": 50.058,
+      "p_vs_50": 0.928226
+    }
+  },
+  "most_skewed_slices": [
+    {
+      "cut": "time_bucket",
+      "key": "open",
+      "n": 2663,
+      "up_share_pct": 47.916,
+      "p_vs_50": 0.031477
+    },
+    {
+      "cut": "time_bucket",
+      "key": "morning",
+      "n": 9786,
+      "up_share_pct": 48.416,
+      "p_vs_50": 0.001726
+    },
+    {
+      "cut": "time_bucket",
+      "key": "power-hour",
+      "n": 6394,
+      "up_share_pct": 48.655,
+      "p_vs_50": 0.031476
+    },
+    {
+      "cut": "time_bucket",
+      "key": "afternoon",
+      "n": 10994,
+      "up_share_pct": 50.946,
+      "p_vs_50": 0.047284
+    },
+    {
+      "cut": "year",
+      "key": "2024",
+      "n": 12192,
+      "up_share_pct": 49.172,
+      "p_vs_50": 0.067336
+    }
+  ]
+}

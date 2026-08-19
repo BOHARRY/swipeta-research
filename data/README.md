@@ -57,3 +57,29 @@ different.
 shared bar directory silently redefines the measurement when the directory grows — which happened once
 here, and is why the lists are hard-coded. To measure a wider universe, write a new list and a new
 output file rather than editing an existing one.
+
+---
+
+# The question bank (`bank_balance.py` only)
+
+`bank_balance.py` does not read bars. It reads the shipped question bank — one JSON object per line —
+passed as `--pool` (or `BANK_JSONL`):
+
+```bash
+python research/bank_balance.py --pool /path/to/bank.jsonl
+```
+
+It touches four fields and ignores everything else, so any file with these will work:
+
+| Field | Type | Notes |
+|---|---|---|
+| `answer` | `"up"` or `"down"` | the outcome the question settles to |
+| `symbol` | string | used for a cut that is computed but not published |
+| `decision_ts` | ISO timestamp | only the year is read |
+| `tags.time_bucket` | string | `open` / `morning` / `midday` / `afternoon` / `power-hour` |
+
+⚠️ The `answer` key is matched **with its key name**, because `up` and `down` also appear as values
+elsewhere in a record. A looser match counts those and quietly shifts the result.
+
+The bank itself is not published here: it is the product. What is published is the balance
+measurement computed from it, in `results/bank_balance.json`.
