@@ -119,10 +119,15 @@ breakouts; the first committed run produced 20,650. The article's figures had co
 scripts with slightly different sampling, and nothing tied them together. The article was corrected to
 the committed script, which became the single source of truth.
 
-**2026-08-17 — a claim that was never measured.** An article asserted that a ~60% fade rate was "not an
-artifact of our selection — it is there in the raw candidate pool before any filtering". A later script
-measured the unfiltered rate at **49.99%**: a coin. Nobody reconciled the two, and the false sentence
-stood for a week while a second article built on it.
+**2026-08-17 — a claim that was never measured.** An article published on 2 August asserted that a
+~60% fade rate was "not an artifact of our selection — it is there in the raw candidate pool before
+any filtering". It was not: unfiltered, the rate is **49.99%**.
+
+The sentence stood for **fifteen days**, and a second article was written on top of it. For the last
+**nine** of those days the contradicting measurement already existed — `horizon_sweep.py`, run on
+8 August — and nobody reconciled the two. Once we did start looking, the cause was attributed to the
+wrong stage twice (the magnitude band, then the one-per-session pick) before it was located in the
+spacing rule. Both articles were corrected on 17 August.
 
 Three things came out of that, and all three are cheap:
 
