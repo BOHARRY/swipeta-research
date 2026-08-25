@@ -76,8 +76,11 @@ re-derive it. See [`data/README.md`](data/README.md).
 The analysis here was produced by the committed scripts. The market data they read is licensed and
 cannot be redistributed, so what is committed beside each script is its **output**: every figure
 quoted in an article can be checked against `results/` without access to the bars, and re-derived
-from equivalent bars by anyone who has them. There are no releases or tags yet — a figure is
-reproducible from the commit its output was written in.
+from equivalent bars by anyone who has them.
+
+Each publication set is tagged by date — `v2026.08.25` is the first. A tag pins the exact scripts and
+outputs that produced the figures live at that moment, which is what to cite when a number needs to
+be checked against the state it came from. Links in this README always point at the latest.
 
 AI tools assisted with parts of the implementation, as disclosed in the `Co-Authored-By` trailers in
 this repository's commit history. The authors reviewed the methodology, validated the outputs, and
